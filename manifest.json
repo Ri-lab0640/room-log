@@ -1,0 +1,20 @@
+
+{
+    "name": "ROOM LOG",
+    "short_name": "ROOM LOG",
+    "description": "ホテル清掃記録アプリ",
+    "lang": "ja",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#121418",
+    "theme_color": "#121418",
+    "icons": [
+        {
+            "src": "./icon.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
+}
